@@ -1,5 +1,6 @@
 package au.com.example.user;
 
+
 import au.com.example.persistence.dao.user.UserDAO;
 import au.com.example.persistence.exceptions.CreateUserException;
 import au.com.example.service.user.model.SpringUserDetail;
